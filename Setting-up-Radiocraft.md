@@ -19,12 +19,11 @@ The dev team uses [Prism Launcher](https://prismlauncher.org/), and these instru
     2. Select Mods from the left menu
     3. For Simple Voice Chat, simply click the `Download mods` button in the upper right, then search `simple voice chat`
     4. Click the Simple Voice Chat option, select a version, then click `Select mod for download`
-    5. Select other mods you want to include as desired.
-    6. Click `Review and confirm` at the bottom when you are ready to install, make sure they are checked, then click OK
-5. Add Radiocraft (This is required until Modrinth approves our mod)
-    1. Download the most recent release from the [GitHub releases page](https://github.com/hammcmod/RadioCraft/releases)
-    2. In the Mods tab from above, select `Add file` and navigate to the jar file you downloaded
-6. Launch the instance - There is a `Launch` button at the bottom of the console window, or you can double click the instance on the main launcher
+    5. For Radiocraft, simply click the `Download mods` button in the upper right again, then search `Radiocraft`
+    6. Click the Radiocraft option, select a version, then click `Select mod for download`
+    7. Select other mods you want to include as desired.
+    8. Click `Review and confirm` at the bottom when you are ready to install, make sure they are checked, then click OK
+5. Launch the instance - There is a `Launch` button at the bottom of the console window, or you can double click the instance on the main launcher
 
 ## Troubleshooting
 
@@ -37,4 +36,4 @@ The dev team uses [Prism Launcher](https://prismlauncher.org/), and these instru
 
 > I want to use the Official Minecraft Launcher
 
-* Please use the [NeoForge installer](https://neoforged.net/)
+* Please use the [NeoForge installer](https://neoforged.net/). You will then want to find the mods folder and add both the Simple Voice Chat and Radiocraft .jar files to it.
