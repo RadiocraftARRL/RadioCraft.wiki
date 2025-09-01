@@ -8,7 +8,11 @@ The dev team uses [Prism Launcher](https://prismlauncher.org/), and these instru
 2. Set up your user profile (Click "Manage Accounts" from the upper right dropdown, and follow instructions to log into your Microsoft account)
 
 ## Prepare the instance
-
+> [!TIP]
+> **Just want Radiocraft by itself and not experienced with modding?**
+> 
+> You can click `Add Instance` in the top left of Prism and select `Import` then enter `https://radiocraft.w1btr.com/wp-content/uploads/Prism-Launcher/Radiocraft-Latest.zip` to setup Minecraft with Radiocraft, all its requirements, and a demo world!
+----
 1. At the top left, click `Add Instance` or right click in open space and select `Create Instance`
 2. Name the instance at the top; you can also provide a group name and an icon for the instance (optional)
 3. Configure the Instance
